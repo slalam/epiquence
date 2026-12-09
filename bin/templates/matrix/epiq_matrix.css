@@ -1,0 +1,18 @@
+/* EPIquence distance matrices: shared by the run report and the surveillance pages */
+.act { color: var(--link, #1d5fb8); background: none; border: 0; padding: 0; cursor: pointer; font-size: 12px; }
+.act:hover { text-decoration: underline; }
+.view-head { display: flex; align-items: center; gap: 12px; margin: 0 0 8px; min-height: 18px; }
+.labels { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0; font-size: 12px; color: var(--muted, #6b7280); }
+.labels > span { margin-right: 2px; }
+.chip { display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--line-2, #d1d5db); border-radius: 999px; padding: 2px 10px 2px 7px; cursor: pointer; color: var(--ink, #1f2328); background: #fff; }
+.chip input { accent-color: var(--brand, #d85a3b); margin: 0; }
+.chip.off { color: var(--muted, #6b7280); background: var(--head, #f9fafb); }
+.view-note { color: var(--muted, #6b7280); font-size: 12px; }
+.view-head .acts { margin-left: auto; display: flex; gap: 14px; white-space: nowrap; }
+.view { border: 1px solid var(--line, #e5e7eb); border-radius: 6px; overflow: auto; max-height: 640px; background: #fff; }
+.view.heat { padding: 10px; }
+.legend-ramp { display: flex; align-items: center; gap: 8px; font-size: 11px; color: var(--muted, #6b7280); margin-top: 6px; }
+.legend-ramp i { display: inline-block; width: 160px; height: 8px; border-radius: 2px; }
+.legend-ramp .ln { margin-left: 6px; }
+.fs-host:fullscreen { background: #fff; padding: 16px 24px; overflow: auto; }
+.fs-host:fullscreen .view { max-height: none; height: calc(100vh - 110px); }

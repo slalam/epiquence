@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="EPIquence build_run_report.py">
+<title>%%TITLE%%</title>
+<style>%%CSS%%</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#" aria-label="EPIquence">%%LOGO%%</a>
+  <div class="run">
+    <h1 id="run-title">Run report</h1>
+    <p id="run-meta"></p>
+  </div>
+</header>
+<nav class="jump" id="jump" aria-label="Report sections"></nav>
+<main id="main"></main>
+<script id="report-data" type="application/json">%%DATA%%</script>
+%%LIBS%%
+<script>(function () { var s = document.createElement("script"); s.textContent = document.getElementById("lib-d3").textContent; document.head.appendChild(s); })();</script>
+<script>%%VENDOR%%</script>
+<script>%%APP%%</script>
+</body>
+</html>

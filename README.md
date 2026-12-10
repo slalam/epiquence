@@ -24,6 +24,14 @@ In addition, EPIquence can keep **cumulative genomic surveillance** of each of t
 - **One interactive report per run:** Builds a single interactive report summarising all analyses for each run including QC, assembly, taxonomy, typing, AMR, virulence, plasmid, outbreak, and HGT results.
 - **GUI launcher:** A web interface that scans the direcotory of reads, builds a sample sheet, allows sample renaming, invidual modules can be toggled on and off, choose compute profile, launches or resumes workflow runs in the background.
 
+## Benchmarking
+
+This pipeline was benchmarked on four empirical foodborne outbreak datasets
+(*Listeria monocytogenes*, *Salmonella enterica*, *Campylobacter jejuni* and *Escherichia coli*) from
+[Timme et al., 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5782805/).
+
+[EPIquence generated benchmarking results report](https://slalam.github.io/epiquence/benchmarking_epiquence_run_report.html)
+
 ## Workflow launcher
 
 <p align="center">
